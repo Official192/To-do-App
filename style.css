@@ -9,13 +9,13 @@ body {
     justify-content: center;
     min-height: 100vh;
     align-items: flex-start;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
     color: white;
     background-image: url(assets/bg.webp);
     background-color: black;
     background-repeat: no-repeat;
     background-size: cover;
-  
-     
 }
 
 .listing {
@@ -29,17 +29,16 @@ body {
     border-radius: 10px;
 }
 
-#iconm {
-    color: white;
-    font-size: 1.4rem;
-}
+#iconm { color: white; font-size: 1.4rem; }
 
-main {
-    background: rgba(255, 255, 255, 0.042);
+.first-con {
+    background: rgba(255, 255, 255, 0.155);
     backdrop-filter: blur(20px);
-    width: 400px;
+    max-width: 400px;
+    text-align: center;
     padding: 15px;
-    margin-top: 100px;
+    margin-top: 60px;
+    border: 1px solid rgba(128, 128, 128, 0.236);
     gap: 5px;
     display: flex;
     flex-wrap: wrap;
@@ -47,36 +46,39 @@ main {
     border-radius: 10px;
 }
 
+.outliner{
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.155);
+    border-radius: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.703);
+    bottom: 50px;
+    right: 40px; 
+    max-width: 240px;  
+    position: absolute;
+}
+
     input {
     margin-top: 10px;
-    background-color: rgba(255, 255, 255, 0.071) !important;
-    border: none !important;
+    background-color: rgba(255, 255, 255, 0.071);
+    border: none;
     border-radius: 5px;
-    padding: 10px;
-    color: white !important;
-    width: 280px;
-    height: 37px;
-    }
+    padding: 7px;
+    color: white;
+    width: 250px;
+    height: 33px;
+ }
 
 
-    input:focus {
-        box-shadow: rgb(0, 255, 200) 10px 10px 10px 10px solid !important;
-         border: solid rgba(0, 81, 202, 0.638) 1px !important;
-         border-color: none !important;
-         box-shadow: none !important;
-         outline: 0;
-    }
+input:focus {
+    border: solid rgba(0, 81, 202, 0.638) 1px;
+    outline: 0;
+ }
 
-    button {
-        margin-top: 10px;
-    }
+button {margin-top: 10px;}
+
 
 @media (max-width: 480px) {
-    main {
-        width: 95%;
-    }
-
-    input{
-        width: 80%;
-    }
+    main {width: 95%;  z-index: 1;}
+    .first-con{ margin-top: 50px;} input{width: 80%;}
+    .outliner{ left: 40px; height: 75px; }
 }
